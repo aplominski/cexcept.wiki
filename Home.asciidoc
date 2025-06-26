@@ -75,7 +75,7 @@ Simply include `cexcept_library.h` in your project and compile normally. No addi
 
 == Contact and Support
 
-For questions, bug reports, and feature requests, contact: olek@example.com
+For questions, bug reports, and feature requests, contact: plominski.aleksander@gmail.com
 
 == License
 
